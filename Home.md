@@ -126,28 +126,29 @@ See repository https://github.com/hydrabus/hydranfc_v2_sniffer_decoder
 	/usr/share/libsigrokdecode/decoders
 	```
 
-## Verifying Installation
+## Start a capture
 
-### Verify in DSView
+### DSView
 
 1. Launch DSView
-2. Open "Decoder" panel
-3. Search for "hydranfc"
-4. The "HydraNFC V2 Sniffer" should appear in the list
+2. Start a Capture (see the [Hardware Setup](#hardware-setup) section)
+3. Open "Decoder" panel
+4. Search for "hydranfc"
+5. The "HydraNFC V2 Sniffer" should appear in the list
 	* Choose the channel corresponding to HydraNFC v2 ST25R3916 CSO pin (Digital Demodulation output)
 	* Option "Time Tag in µs" can be changed to 1000 instead of default 10000 for some Tags like MifareClassic...
-5. If not visible, restart DSView or check the decoder path installation
+6. If not visible, restart DSView or check the decoder path installation
 
-### Verify in PulseView
+### PulseView
 
 1. Launch PulseView
-2. Start a Capture on the 
-2. Click "Decoders" button
-3. Search for "hydranfc" in the decoder list
-4. The "HydraNFC V2 Sniffer" should appear in the list
+2. Start a Capture (see the [Hardware Setup](#hardware-setup) section)
+3. Click "Decoders" button
+4. Search for "hydranfc" in the decoder list
+5. The "HydraNFC V2 Sniffer" should appear in the list
 	* Choose the channel corresponding to HydraNFC v2 ST25R3916 CSO pin (Digital Demodulation output)
 	* Option "Time Tag in µs" can be changed to 1000 instead of default 10000 for some Tags like MifareClassic...
-5. If not visible, restart DSView or check the decoder path installation
+6. If not visible, restart DSView or check the decoder path installation
 
 ## Troubleshooting
 
