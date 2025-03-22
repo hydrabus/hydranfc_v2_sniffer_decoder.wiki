@@ -66,7 +66,7 @@ See repository https://github.com/hydrabus/hydranfc_v2_sniffer_decoder
 2. **Install the HydraNFC V2 Sniffer Decoder Plugin**
 	* Download the latest plugin from [https://github.com/hydrabus/hydranfc_v2_sniffer_decoder/releases](https://github.com/hydrabus/hydranfc_v2_sniffer_decoder/releases)
 	* Extract the downloaded archive
-	* Rename the directory to `hydranfc_v2_sniffer_decoder` (it shall contains files __init__.py, pd.py ...)
+	* Rename the directory to `hydranfc_v2_sniffer_decoder` (it shall contains files `__init__.py`, `pd.py` ...)
 	* Copy the `hydranfc_v2_sniffer_decoder` folder to:
 	```
 	C:\Program Files\DSView\decoders\
@@ -81,7 +81,7 @@ See repository https://github.com/hydrabus/hydranfc_v2_sniffer_decoder
 2. **Install the HydraNFC V2 Sniffer Decoder Plugin**
 	* Download the latest plugin from [https://github.com/hydrabus/hydranfc_v2_sniffer_decoder/releases](https://github.com/hydrabus/hydranfc_v2_sniffer_decoder/releases)
 	* Extract the downloaded archive
-	* Rename the directory to `hydranfc_v2_sniffer_decoder` (it shall contains files __init__.py, pd.py ...)
+	* Rename the directory to `hydranfc_v2_sniffer_decoder` (it shall contains files `__init__.py`, `pd.py` ...)
 	* Copy the `hydranfc_v2_sniffer_decoder` folder to `DSView/decoders/` directory
 
 ### Installing PulseView (sigrok)
