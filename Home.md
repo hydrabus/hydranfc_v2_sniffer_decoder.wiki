@@ -6,6 +6,9 @@ The **HydraNFC V2 Sniffer Decoder** v0.8.3 is an open source specialized protoco
 
 See repository https://github.com/hydrabus/hydranfc_v2_sniffer_decoder
 
+HydraNFC v2: Real-Time NFC Sniffing & Cracking Powerhouse Video by Penthertz
+https://www.youtube.com/watch?v=2Cf_BwMrgbk
+
 ## System Requirements
 
 ### Hardware
